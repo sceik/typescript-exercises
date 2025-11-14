@@ -1,0 +1,7 @@
+# Ignora i file generati e le dipendenze
+node_modules
+dist
+solutions
+# Ignora le soluzioni degli esercizi
+#solutions
+
